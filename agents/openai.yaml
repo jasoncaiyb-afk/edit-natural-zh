@@ -1,0 +1,4 @@
+interface:
+  display_name: "中文去 AI 味 · 保留作者口气"
+  short_description: "起草中文团队报告，校准译词和统计口径，保留作者自己的语气"
+  default_prompt: "用 $edit-natural-zh 帮我润色这段中文，保留我平时说话的口气。"
