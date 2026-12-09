@@ -12,5 +12,5 @@
 
 > 用 $edit-natural-zh 把这些工作记录整理成一份给同事看的简报。先写这周真正有变化的事，再交代依据。还要查、但不影响当前判断的问题留在工作记录里。
 
-[完整写作指引](SKILL.md) · [报告原文与改法](references/report-examples.md) · [第三方来源与许可](THIRD-PARTY-NOTICES.txt)
+[完整写作指引](SKILL.md) · [通用改写示例](references/report-examples.md) · [第三方来源与许可](THIRD-PARTY-NOTICES.txt)
 
