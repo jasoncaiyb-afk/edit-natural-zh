@@ -1,4 +1,4 @@
 interface:
   display_name: "中文团队报告"
-  short_description: "用具体业务变化串起判断和安排，起草或改写给同事看的中文报告"
-  default_prompt: "用 $write-zh-team-report 把这些材料整理成一份可直接发给团队的中文报告，沿用已定口径，保留待确认事项。"
+  short_description: "区分周报、月报、经营复盘与调研报告，核对数字、比较依据和行动安排"
+  default_prompt: "请用 $write-zh-team-report 按这份材料的实际用途起草报告，沿用团队惯用的书面表达和指标口径，保留待确认事项。"
